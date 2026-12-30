@@ -815,3 +815,41 @@ html[lang=ur] h1{line-height:1.45}html[lang=ta] h1{line-height:1.25}
 .rv-stars{color:var(--gold);display:flex;gap:2px}
 @media(max-width:1000px){.reviews{column-count:2}}
 @media(max-width:640px){.reviews{column-count:1}}
+
+/* ===== Mobile readability + scroll fixes (Dec 30) ===== */
+/* Scrolling: html clip + body hidden turned <body> into its own scroll container
+   (overflow-y:auto). Clip both instead, so only the viewport scrolls.
+   Old browsers without clip fall back to body hidden, which propagates to the viewport. */
+html,body{overflow-x:clip}
+@supports not (overflow:clip){html{overflow-x:visible}body{overflow-x:hidden}}
+
+/* fewer GPU layers: reveal no longer pins ~60 layers in memory before they animate */
+.js .reveal{will-change:auto}
+
+/* text contrast: darker gold for small text on light surfaces, light gold on dark ones */
+:root{--mute:#4f5f58;--gold-ink:#7a5d17}
+.eyebrow,.founder small,.founder-tile .creds,.sched dt{color:var(--gold-ink)}
+.dark .eyebrow,.bento-sec .eyebrow,.big-head.light .eyebrow,.botan .eyebrow,.dark-mesh .eyebrow{color:#ffe7a8}
+
+/* white cards in dark sections stay white (a phone-only rule had turned them see-through) */
+.gt.white-tile{background:rgba(255,255,255,.94)}
+.gt.pill-tile{background:rgba(255,255,255,.9)}
+.gt.pill-tile.light-pill{background:rgba(255,255,255,.8)}
+
+/* dark sections: calmer bright spot + softer blooms behind text, slightly deeper glass */
+.bento-sec{background:radial-gradient(900px 600px at 15% 10%,rgba(86,190,170,.3),transparent 60%),radial-gradient(800px 600px at 90% 90%,rgba(201,162,75,.3),transparent 60%),linear-gradient(160deg,#145f4e,#0d4a3b 55%,#0a2e24)}
+.bento-sec .bloom-bg{opacity:.55}
+.bento-sec .gt:not(.white-tile):not(.pill-tile):not(.poster-tile){background:rgba(6,36,28,.3)}
+
+@media(max-width:900px){
+  /* no backdrop blur while scrolling on phones: solid-enough header instead */
+  .hdr-in{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,40,31,.62);border-color:rgba(255,255,255,.28)}
+  .hdr.solid .hdr-in{background:rgba(255,255,255,.95)}
+  /* dark glass tiles: tint them a little darker so white text reads over the bright teal */
+  .bento-sec .gt:not(.white-tile):not(.pill-tile):not(.poster-tile){background:rgba(6,36,28,.42)}
+  .bento-sec .big-head.light p{color:#e6f3ed}
+  .glass-chip{background:rgba(8,40,31,.74)}
+  /* background flower SVGs were already faint on phones; dropping them cuts paint work while scrolling */
+  .bloom-bg{display:none}
+  .bento-sec .big-head.light .eyebrow,.bento-sec .big-head.light p{text-shadow:0 1px 10px rgba(4,30,22,.6)}
+}
