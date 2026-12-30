@@ -1,17 +1,19 @@
-// Single place to edit clinic details. Replace PLACEHOLDER values before launch.
+// Single place to edit clinic details.
 // All visible copy (English / Tamil / Urdu) lives in lib/i18n.ts.
 export const site = {
   name: "Madina Health & Wellness Centre",
   url: "https://madinahealtheducation.com",
-  // TODO(client): real WhatsApp number in international format, digits only (e.g. 919876543210)
-  whatsapp: "910000000000",
-  phone: "+910000000000", // TODO(client): real number for tel: links (click-to-call)
-  phoneDisplay: "+91 00000 00000", // TODO(client)
-  email: "info@madinahealtheducation.com", // TODO(client): confirm
+  whatsapp: "919884527003", // WhatsApp bookings, international format, digits only
+  phone: "+919884527003", // for tel: links (click-to-call)
+  phoneDisplay: "+91 98845 27003",
+  email: "madinahijamachennai@gmail.com",
   address: ["No.21, Muhammed Hussain Khan Lane,", "Dr. Besant Road, Royapettah,", "Chennai – 600 014"],
-  mapQuery: "Muhammed Hussain Khan Lane, Dr. Besant Road, Royapettah, Chennai 600014",
-  instagram: "https://www.instagram.com/", // TODO(client): replace with the clinic profile URL
-  youtube: "https://www.youtube.com/", // TODO(client): replace with the clinic channel URL
+  // Clinic pin from the client's Google Maps link (used for the map embed and structured data)
+  geo: { lat: 13.0526793, lng: 80.2717298 },
+  mapsUrl: "https://www.google.com/maps/place/Madina+Health+%26+Wellness+Centre+%7C+Cupping+%26+Acupressure/@13.0526845,80.2691549,1059m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a526626a50daa3b:0x221f7ff64067cb2e!8m2!3d13.0526793!4d80.2717298!16s%2Fg%2F11c2pwt6s4",
+  instagram: "", // TODO(client): Instagram profile URL (icon is hidden while empty)
+  youtube: "https://www.youtube.com/@madinahijama7124",
+  facebook: "https://www.facebook.com/profile.php?id=100071791502790",
 };
 
 export function waLink(message: string) {
@@ -26,4 +28,4 @@ export const stats = [
 ];
 
 export const serviceIcons = ["salad", "leaf", "hands", "cupping"] as const;
-export const courseIcons = ["leaf", "salad", "cupping"] as const;
+export const courseIcons = ["leaf", "hands", "salad", "flower", "cupping"] as const;

@@ -12,8 +12,8 @@ import CallButton from "@/components/CallButton";
 import Icon, { type IconName } from "@/components/Icon";
 import Fx from "@/components/Fx";
 import ContactForm from "@/components/ContactForm";
-import { FaWhatsapp, FaInstagram, FaYoutube } from "react-icons/fa6";
-import { Download, MapPin, Clock, Phone, ArrowRight } from "lucide-react";
+import { FaWhatsapp, FaInstagram, FaYoutube, FaFacebook } from "react-icons/fa6";
+import { Download, MapPin, Clock, Phone, Mail, Navigation, ArrowRight } from "lucide-react";
 import { site, waLink, serviceIcons } from "@/lib/site";
 import { getDict, fill, type Lang } from "@/lib/i18n";
 
@@ -130,9 +130,12 @@ export default function Home({ lang }: { lang: Lang }) {
                 <b><Clock size={14} aria-hidden /> {t.contact.hours}</b><span>{t.contact.hoursVal}</span>
                 <b><Phone size={14} aria-hidden /> {t.contact.phone}</b>
                 <span><a className="tel" href={`tel:${site.phone}`} dir="ltr">{site.phoneDisplay}</a></span>
+                <b><Mail size={14} aria-hidden /> {t.contact.email}</b>
+                <span><a className="tel" href={`mailto:${site.email}`} dir="ltr">{site.email}</a></span>
               </address>
               <iframe title={t.contact.mapTitle} loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`} />
+                src={`https://www.google.com/maps?q=${site.geo.lat},${site.geo.lng}&z=17&output=embed`} />
+              <a className="pill soft dir-link" href={site.mapsUrl} target="_blank" rel="noopener noreferrer"><Navigation size={15} aria-hidden /> {t.contact.directions}</a>
             </Reveal>
             <Reveal delay={120}><div className="formcard"><h3>{t.contact.form.title}</h3><ContactForm form={t.contact.form} message={t.wa.form} /></div></Reveal>
           </div>
@@ -143,8 +146,9 @@ export default function Home({ lang }: { lang: Lang }) {
         <div className="wrap">
           <b>{site.name}</b>
           <div className="socials">
-            <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram size={20} /></a>
+            {site.instagram && <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram size={20} /></a>}
             <a href={site.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube"><FaYoutube size={20} /></a>
+            <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FaFacebook size={20} /></a>
             <a href={waLink(t.wa.hello)} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><FaWhatsapp size={20} /></a>
           </div>
           <p>{t.footer.recognised}</p>

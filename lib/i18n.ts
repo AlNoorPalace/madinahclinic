@@ -10,7 +10,7 @@ export const fill = (s: string, vars: Record<string, string>) => s.replace(/\{(\
 const en = {
   meta: {
     title: "Madina Health & Wellness Centre | Diet, Hijama & Acupressure in Chennai",
-    description: "One-on-one personalised diet plans, lifestyle therapy, acupressure and Hijama (cupping) in Chennai & online — plus Thibb, acupressure and Hijama courses. 12+ years, 5000+ happy clients.",
+    description: "One-on-one personalised diet plans, lifestyle therapy, acupressure and Hijama (cupping) in Chennai & online — plus Home Therapist courses and a Hijama workshop. 12+ years, 5000+ happy clients.",
     locale: "en_IN",
   },
   nav: { conditions: "Conditions", services: "Services", courses: "Courses", about: "About", faq: "FAQ", contact: "Contact", book: "Book Consultation", menu: "Toggle menu", language: "Language", call: "Call us" },
@@ -61,15 +61,19 @@ const en = {
   },
   courses: {
     eyebrow: "Education & training", title1: "Learn to care for your family,", title2: "at home",
-    sub: "Gain skills in Thibb, cupping therapy and clinical nutrition from an experienced practitioner.",
-    badge: "Home Therapist Programme", enquire: "Enquire now",
+    sub: "Online courses in Prophetic Medicine, acupressure, diet & lifestyle therapy and counselling, plus a hands-on cupping (Hijama) workshop.",
+    enquire: "Enquire now",
     items: [
-      { title: "Thibb & Acupressure Course", text: "Learn the concepts of Thibb (Prophetic Medicine), healing Thibb foods, along with the science and art of acupressure — meridian theory, point location, and treatment protocols for pain, stress, and metabolic disorders.", tags: ["Thibb", "Acupressure", "Meridian Theory", "Protocols"] },
-      { title: "Diet & Lifestyle Therapy Course", text: "A course in clinical nutrition covering therapeutic diet planning, disease management through food, supplement science, and counselling techniques for real-world patient care.", tags: ["Diet Planning", "Lifestyle Therapy", "Counselling"] },
-      { title: "Hijama (Cupping Therapy) Workshop", text: "A comprehensive workshop on the traditional Islamic healing practice of Hijama. Learn wet cupping, dry cupping, protocols, hygiene, and patient management.", tags: ["Wet Cupping", "Dry Cupping", "Protocols", "Hygiene"] },
+      { title: "Prophetic Medicine (Thibbe Nabawi)", badge: "Home Therapist Programme", facts: ["Online", "2 months", "18 classes · 2 a week", "Recorded videos & a few live sessions"], text: "In this course, you will understand health and disease from the Islamic perspective and the Sunnah ways of healing. You will also learn about the various Thibb herbs and Sunnah ways of treatment." },
+      { title: "Acupressure Course", badge: "Home Therapist Programme", facts: ["Online", "2 months", "18 classes · 2 a week", "Recorded videos & a few live sessions"], text: "In this course, you will learn about the energy pathways and the locations of various acupoints across the human body. You will also learn various techniques to stimulate the acupoints to treat various diseases." },
+      { title: "Diet & Lifestyle Therapy Course", badge: "Home Therapist Programme", facts: ["Online", "3 months", "25 classes · 2 a week", "Recorded videos & a few live sessions"], text: "In this course, you will learn about the modern concepts of nutritional values and healing properties present in food. You will also learn about diet plans and lifestyle therapies for common everyday diseases." },
+      { title: "Counselling Therapy with Flower Remedies", badge: "Home Therapist Programme", facts: ["Online", "2 months", "18 classes · 2 a week", "Recorded videos & a few live sessions"], text: "In this course, you will learn about the common mental, emotional and mood disorders which prevail in our times. You will also learn how to manage them with proven techniques, practices and flower remedies." },
+      { title: "Cupping Therapy (Hijama) Workshop", badge: "Workshop", facts: ["Offline · in person", "1–2 days"], text: "A comprehensive workshop covering the traditional Islamic healing practice of Hijama. Learn cupping, protocols, hygiene, and patient management." },
     ],
-    join: { title: "Who can join?", points: ["Anyone who wants to care for their family at home", "Learn practical, hands-on protocols", "Taught by a practitioner with 12+ years of experience"], btn: "Ask for dates & fees" },
-    pills: { trained: "Practitioners trained", trainedVal: "Hundreds", offered: "Programmes offered", offeredVal: "3 courses" },
+    features: { title: "What you get", items: ["Recorded sessions", "Study material in PDF format", "Live classes for doubt clarification & revision", "Learn at your own pace", "Lifetime access to all the course content", "Participation certificate on course completion"] },
+    schedule: { title: "Batch schedule", items: [["April – May", "Counselling Therapy with Flower Remedies"], ["June – July", "Prophetic Medicine"], ["August – September", "Acupressure"], ["October – December", "Diet & Lifestyle Therapy"]] as [string, string][] },
+    join: { title: "Who can join?", points: ["Dietitians, physicians, psychotherapists, health coaches & health enthusiasts", "Taught in English, Urdu and Tamil", "Only a participation certificate is given", "Fee details are shared on enquiry"], btn: "Ask for dates & fees" },
+    pills: { trained: "Practitioners trained", trainedVal: "Hundreds", offered: "Programmes offered", offeredVal: "4 courses + workshop" },
   },
   about: {
     eyebrow: "About us", title1: "Wellness begins", title2: "at home",
@@ -89,11 +93,7 @@ const en = {
   },
   testimonials: {
     eyebrow: "Kind words", title: "Stories from our clients",
-    items: [
-      { name: "Client name", place: "Chennai", text: "Placeholder — replace with a genuine client review before launch." },
-      { name: "Client name", place: "Online client", text: "Placeholder — replace with a genuine client review before launch." },
-      { name: "Client name", place: "Dubai", text: "Placeholder — replace with a genuine client review before launch." },
-    ],
+    items: [] as { name: string; place: string; text: string }[],
     rating: "Google rating", ratingNote: "Rated by 5000+ happy clients", shareTitle: "Been treated by us?", shareBtn: "Share your experience",
   },
   faq: {
@@ -102,14 +102,16 @@ const en = {
       ["Do you offer online consultations?", "Yes. Consultations are available online (anywhere in India and abroad) as well as in person at our Royapettah, Chennai centre."],
       ["What happens in the first session?", "We review your medical history, reports, diet and lifestyle, then build a personalised plan and schedule your follow-ups."],
       ["Is Hijama safe?", "Hijama is performed by trained practitioners using single-use sterile equipment and strict hygiene protocols. We assess suitability before every session."],
-      ["Who can join the courses?", "Anyone who wants to care for themselves and their family at home — no medical background is required for the Home Therapist programmes."],
-      ["Will I get a certificate?", "Please enquire on WhatsApp for current course duration, schedule, fees and certification details."],
+      ["Who can join the courses?", "The Home Therapist Programme is open to dietitians, physicians, psychotherapists, health coaches and health enthusiasts."],
+      ["Will I get a certificate?", "Only a participation certificate is given, on course completion."],
+      ["What language are the courses taught in?", "English, Urdu and Tamil."],
+      ["How much are the course fees?", "Fee details are shared only on enquiry. Message us on WhatsApp for fees and the next batch dates."],
     ],
   },
   contact: {
-    eyebrow: "Visit or message us", title: "Begin your healing journey", address: "Address", hours: "Hours", hoursVal: "Mon – Sat · 10:00 AM – 7:00 PM", phone: "Phone", mapTitle: "Map to Madina Health & Wellness Centre", call: "Call now",
+    eyebrow: "Visit or message us", title: "Begin your healing journey", address: "Address", hours: "Hours", hoursVal: "8:00 AM – 1:00 PM · 5:00 PM – 9:00 PM", phone: "Phone", mapTitle: "Map to Madina Health & Wellness Centre", email: "Email", directions: "Get directions", call: "Call now",
     form: { title: "Send an enquiry", name: "Your name", interest: "I'm interested in", brief: "Tell us briefly (optional)", btn: "Continue on WhatsApp",
-      options: ["Diet consultation", "Acupressure therapy", "Hijama (cupping)", "Thibb & Acupressure course", "Diet & Lifestyle Therapy course", "Hijama workshop", "Something else"] },
+      options: ["Diet consultation", "Acupressure therapy", "Hijama (cupping)", "Prophetic Medicine course", "Acupressure course", "Diet & Lifestyle Therapy course", "Counselling Therapy course", "Cupping (Hijama) workshop", "Something else"] },
   },
   footer: { recognised: "Approved & recognised · Reg. No: 72/2016 · THAAHAA", disclaimer: "Information on this site is educational and is not a substitute for professional medical advice, diagnosis or emergency care. Consult your doctor before changing medication.", rights: "All rights reserved." },
   wa: {
@@ -130,7 +132,7 @@ export type Dict = typeof en;
 const ta: Dict = {
   meta: {
     title: "மதீனா ஹெல்த் & வெல்னஸ் சென்டர் | சென்னையில் உணவு, ஹிஜாமா & அக்குபிரஷர்",
-    description: "தனிப்பட்ட உணவுத் திட்டங்கள், வாழ்வியல் சிகிச்சை, அக்குபிரஷர் மற்றும் ஹிஜாமா (கப்பிங்) — சென்னையிலும் ஆன்லைனிலும். திப், அக்குபிரஷர், ஹிஜாமா படிப்புகள். 12+ ஆண்டு அனுபவம், 5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்.",
+    description: "தனிப்பட்ட உணவுத் திட்டங்கள், வாழ்வியல் சிகிச்சை, அக்குபிரஷர் மற்றும் ஹிஜாமா (கப்பிங்) — சென்னையிலும் ஆன்லைனிலும். ஹோம் தெரபிஸ்ட் படிப்புகள் & ஹிஜாமா பயிலரங்கு. 12+ ஆண்டு அனுபவம், 5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்.",
     locale: "ta_IN",
   },
   nav: { conditions: "நோய்கள்", services: "சேவைகள்", courses: "படிப்புகள்", about: "எங்களைப் பற்றி", faq: "கேள்விகள்", contact: "தொடர்புக்கு", book: "ஆலோசனை பெறுங்கள்", menu: "மெனுவை மாற்று", language: "மொழி", call: "அழைக்கவும்" },
@@ -181,15 +183,19 @@ const ta: Dict = {
   },
   courses: {
     eyebrow: "கல்வி & பயிற்சி", title1: "உங்கள் குடும்பத்தைப் பராமரிக்கக் கற்றுக்கொள்ளுங்கள்,", title2: "வீட்டிலேயே",
-    sub: "அனுபவமிக்க நிபுணரிடமிருந்து திப், கப்பிங் சிகிச்சை, மருத்துவ ஊட்டச்சத்து திறன்களைப் பெறுங்கள்.",
-    badge: "ஹோம் தெரபிஸ்ட் திட்டம்", enquire: "விசாரிக்கவும்",
+    sub: "நபிவழி மருத்துவம், அக்குபிரஷர், உணவு & வாழ்வியல் சிகிச்சை, ஆலோசனை சிகிச்சை ஆகிய ஆன்லைன் படிப்புகள் — கூடவே நேரடி கப்பிங் (ஹிஜாமா) பயிலரங்கு.",
+    enquire: "விசாரிக்கவும்",
     items: [
-      { title: "திப் & அக்குபிரஷர் படிப்பு", text: "திப் (நபிவழி மருத்துவம்) கருத்துகள், குணமளிக்கும் திப் உணவுகள், மேலும் அக்குபிரஷரின் அறிவியலும் கலையும் — மெரிடியன் கோட்பாடு, புள்ளிகளைக் கண்டறிதல், வலி, மன அழுத்தம், வளர்சிதை மாற்றப் பிரச்சனைகளுக்கான சிகிச்சை நெறிமுறைகள்.", tags: ["திப்", "அக்குபிரஷர்", "மெரிடியன் கோட்பாடு", "நெறிமுறைகள்"] },
-      { title: "உணவு & வாழ்வியல் சிகிச்சை படிப்பு", text: "சிகிச்சை உணவுத் திட்டமிடல், உணவின் மூலம் நோய் மேலாண்மை, சப்ளிமெண்ட் அறிவியல், நடைமுறை ஆலோசனை நுட்பங்கள் அடங்கிய மருத்துவ ஊட்டச்சத்துப் படிப்பு.", tags: ["உணவுத் திட்டமிடல்", "வாழ்வியல் சிகிச்சை", "ஆலோசனை"] },
-      { title: "ஹிஜாமா (கப்பிங்) பயிலரங்கு", text: "பாரம்பரிய இஸ்லாமிய சிகிச்சை முறையான ஹிஜாமா குறித்த விரிவான பயிலரங்கு. ஈரமான & உலர் கப்பிங், நெறிமுறைகள், சுகாதாரம், நோயாளி மேலாண்மை.", tags: ["ஈரமான கப்பிங்", "உலர் கப்பிங்", "நெறிமுறைகள்", "சுகாதாரம்"] },
+      { title: "நபிவழி மருத்துவம் (திப்பே நபவி)", badge: "ஹோம் தெரபிஸ்ட் திட்டம்", facts: ["ஆன்லைன்", "2 மாதங்கள்", "18 வகுப்புகள் · வாரம் 2", "பதிவு செய்த வீடியோக்கள் & சில நேரலை வகுப்புகள்"], text: "இந்தப் படிப்பில், இஸ்லாமியக் கண்ணோட்டத்தில் ஆரோக்கியம் மற்றும் நோய் பற்றியும், சுன்னா வழியிலான குணமளிக்கும் முறைகள் பற்றியும் புரிந்துகொள்வீர்கள். பல்வேறு திப் மூலிகைகள் மற்றும் சுன்னா வழியிலான சிகிச்சை முறைகளையும் கற்றுக்கொள்வீர்கள்." },
+      { title: "அக்குபிரஷர் படிப்பு", badge: "ஹோம் தெரபிஸ்ட் திட்டம்", facts: ["ஆன்லைன்", "2 மாதங்கள்", "18 வகுப்புகள் · வாரம் 2", "பதிவு செய்த வீடியோக்கள் & சில நேரலை வகுப்புகள்"], text: "இந்தப் படிப்பில், ஆற்றல் பாதைகள் மற்றும் மனித உடல் முழுவதும் அமைந்துள்ள பல்வேறு அக்குப்புள்ளிகளின் இருப்பிடங்களைப் பற்றிக் கற்றுக்கொள்வீர்கள். பல்வேறு நோய்களுக்குச் சிகிச்சையளிக்க அக்குப்புள்ளிகளைத் தூண்டும் பல்வேறு நுட்பங்களையும் கற்றுக்கொள்வீர்கள்." },
+      { title: "உணவு & வாழ்வியல் சிகிச்சை படிப்பு", badge: "ஹோம் தெரபிஸ்ட் திட்டம்", facts: ["ஆன்லைன்", "3 மாதங்கள்", "25 வகுப்புகள் · வாரம் 2", "பதிவு செய்த வீடியோக்கள் & சில நேரலை வகுப்புகள்"], text: "இந்தப் படிப்பில், உணவில் உள்ள ஊட்டச்சத்து மதிப்புகள் மற்றும் குணமளிக்கும் தன்மைகள் குறித்த நவீனக் கருத்துகளைக் கற்றுக்கொள்வீர்கள். பொதுவான அன்றாட நோய்களுக்கான உணவுத் திட்டங்கள் மற்றும் வாழ்வியல் சிகிச்சைகளையும் கற்றுக்கொள்வீர்கள்." },
+      { title: "மலர் மருந்துகளுடன் ஆலோசனை சிகிச்சை", badge: "ஹோம் தெரபிஸ்ட் திட்டம்", facts: ["ஆன்லைன்", "2 மாதங்கள்", "18 வகுப்புகள் · வாரம் 2", "பதிவு செய்த வீடியோக்கள் & சில நேரலை வகுப்புகள்"], text: "இந்தப் படிப்பில், நம் காலத்தில் பரவலாகக் காணப்படும் பொதுவான மன, உணர்ச்சி மற்றும் மனநிலைக் கோளாறுகளைப் பற்றிக் கற்றுக்கொள்வீர்கள். நிரூபிக்கப்பட்ட நுட்பங்கள், பயிற்சிகள் மற்றும் மலர் மருந்துகள் மூலம் அவற்றைக் கையாள்வதையும் கற்றுக்கொள்வீர்கள்." },
+      { title: "கப்பிங் சிகிச்சை (ஹிஜாமா) பயிலரங்கு", badge: "பயிலரங்கு", facts: ["நேரடி (ஆஃப்லைன்)", "1–2 நாட்கள்"], text: "பாரம்பரிய இஸ்லாமிய சிகிச்சை முறையான ஹிஜாமா குறித்த விரிவான பயிலரங்கு. கப்பிங், நெறிமுறைகள், சுகாதாரம், நோயாளி மேலாண்மை ஆகியவற்றைக் கற்றுக்கொள்ளுங்கள்." },
     ],
-    join: { title: "யார் சேரலாம்?", points: ["தங்கள் குடும்பத்தை வீட்டிலேயே பராமரிக்க விரும்பும் எவரும்", "நடைமுறை, கைவழிப் பயிற்சி நெறிமுறைகளைக் கற்கலாம்", "12+ ஆண்டு அனுபவமுள்ள நிபுணர் நடத்துகிறார்"], btn: "தேதி & கட்டணம் கேளுங்கள்" },
-    pills: { trained: "பயிற்சி பெற்றவர்கள்", trainedVal: "நூற்றுக்கணக்கானோர்", offered: "வழங்கப்படும் திட்டங்கள்", offeredVal: "3 படிப்புகள்" },
+    features: { title: "உங்களுக்குக் கிடைப்பவை", items: ["பதிவு செய்யப்பட்ட வகுப்புகள்", "PDF வடிவில் பாடக் குறிப்புகள்", "சந்தேகம் தீர்க்கவும் மீள்பார்வைக்கும் நேரலை வகுப்புகள்", "உங்கள் வேகத்தில் கற்கலாம்", "அனைத்துப் பாட உள்ளடக்கத்திற்கும் வாழ்நாள் அணுகல்", "படிப்பு நிறைவில் பங்கேற்புச் சான்றிதழ்"] },
+    schedule: { title: "வகுப்பு அட்டவணை", items: [["ஏப்ரல் – மே", "மலர் மருந்துகளுடன் ஆலோசனை சிகிச்சை"], ["ஜூன் – ஜூலை", "நபிவழி மருத்துவம்"], ["ஆகஸ்ட் – செப்டம்பர்", "அக்குபிரஷர்"], ["அக்டோபர் – டிசம்பர்", "உணவு & வாழ்வியல் சிகிச்சை"]] as [string, string][] },
+    join: { title: "யார் சேரலாம்?", points: ["உணவியல் நிபுணர்கள், மருத்துவர்கள், உளவியல் சிகிச்சையாளர்கள், ஹெல்த் கோச்கள் & ஆரோக்கிய ஆர்வலர்கள்", "ஆங்கிலம், உருது, தமிழில் கற்பிக்கப்படுகிறது", "பங்கேற்புச் சான்றிதழ் மட்டுமே வழங்கப்படும்", "கட்டண விவரங்கள் விசாரித்தால் மட்டுமே பகிரப்படும்"], btn: "தேதி & கட்டணம் கேளுங்கள்" },
+    pills: { trained: "பயிற்சி பெற்றவர்கள்", trainedVal: "நூற்றுக்கணக்கானோர்", offered: "வழங்கப்படும் திட்டங்கள்", offeredVal: "4 படிப்புகள் + பயிலரங்கு" },
   },
   about: {
     eyebrow: "எங்களைப் பற்றி", title1: "ஆரோக்கியம் தொடங்குவது", title2: "வீட்டிலிருந்தே",
@@ -209,11 +215,7 @@ const ta: Dict = {
   },
   testimonials: {
     eyebrow: "அன்பான வார்த்தைகள்", title: "எங்கள் வாடிக்கையாளர்களின் அனுபவங்கள்",
-    items: [
-      { name: "வாடிக்கையாளர் பெயர்", place: "சென்னை", text: "மாதிரி உரை — தொடங்குவதற்கு முன் உண்மையான வாடிக்கையாளர் கருத்தால் மாற்றவும்." },
-      { name: "வாடிக்கையாளர் பெயர்", place: "ஆன்லைன் வாடிக்கையாளர்", text: "மாதிரி உரை — தொடங்குவதற்கு முன் உண்மையான வாடிக்கையாளர் கருத்தால் மாற்றவும்." },
-      { name: "வாடிக்கையாளர் பெயர்", place: "துபாய்", text: "மாதிரி உரை — தொடங்குவதற்கு முன் உண்மையான வாடிக்கையாளர் கருத்தால் மாற்றவும்." },
-    ],
+    items: [],
     rating: "கூகுள் மதிப்பீடு", ratingNote: "5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்", shareTitle: "எங்களிடம் சிகிச்சை பெற்றீர்களா?", shareBtn: "உங்கள் அனுபவத்தைப் பகிருங்கள்",
   },
   faq: {
@@ -222,14 +224,16 @@ const ta: Dict = {
       ["ஆன்லைன் ஆலோசனை உண்டா?", "ஆம். இந்தியாவிலும் வெளிநாடுகளிலும் எங்கிருந்தும் ஆன்லைனில், அல்லது சென்னை ராயப்பேட்டை மையத்தில் நேரடியாக ஆலோசனை பெறலாம்."],
       ["முதல் அமர்வில் என்ன நடக்கும்?", "உங்கள் மருத்துவ வரலாறு, அறிக்கைகள், உணவு, வாழ்க்கைமுறையை ஆய்வு செய்து, தனிப்பட்ட திட்டம் அமைத்து, தொடர் சந்திப்புகளைத் திட்டமிடுவோம்."],
       ["ஹிஜாமா பாதுகாப்பானதா?", "பயிற்சி பெற்றவர்கள், ஒருமுறை பயன்படுத்தும் கிருமிநீக்கம் செய்யப்பட்ட கருவிகள் மற்றும் கடுமையான சுகாதார நெறிமுறைகளுடன் ஹிஜாமா செய்கிறார்கள். ஒவ்வொரு அமர்வுக்கும் முன் உங்கள் தகுதியை மதிப்பிடுகிறோம்."],
-      ["படிப்புகளில் யார் சேரலாம்?", "தங்களையும் குடும்பத்தையும் வீட்டிலேயே பராமரிக்க விரும்பும் எவரும் — ஹோம் தெரபிஸ்ட் திட்டங்களுக்கு மருத்துவப் பின்னணி தேவையில்லை."],
-      ["சான்றிதழ் கிடைக்குமா?", "படிப்பின் காலம், அட்டவணை, கட்டணம், சான்றிதழ் விவரங்களுக்கு வாட்ஸ்அப்பில் விசாரிக்கவும்."],
+      ["படிப்புகளில் யார் சேரலாம்?", "உணவியல் நிபுணர்கள், மருத்துவர்கள், உளவியல் சிகிச்சையாளர்கள், ஹெல்த் கோச்கள் மற்றும் ஆரோக்கிய ஆர்வலர்கள் ஹோம் தெரபிஸ்ட் திட்டத்தில் சேரலாம்."],
+      ["சான்றிதழ் கிடைக்குமா?", "படிப்பு நிறைவில் பங்கேற்புச் சான்றிதழ் மட்டுமே வழங்கப்படும்."],
+      ["படிப்புகள் எந்த மொழியில் நடத்தப்படுகின்றன?", "ஆங்கிலம், உருது மற்றும் தமிழ்."],
+      ["படிப்புக் கட்டணம் எவ்வளவு?", "கட்டண விவரங்கள் விசாரித்தால் மட்டுமே பகிரப்படும். கட்டணம் மற்றும் அடுத்த பேட்ச் தேதிகளுக்கு வாட்ஸ்அப்பில் செய்தி அனுப்புங்கள்."],
     ],
   },
   contact: {
-    eyebrow: "வருகை தாருங்கள் அல்லது செய்தி அனுப்புங்கள்", title: "உங்கள் நலப் பயணத்தைத் தொடங்குங்கள்", address: "முகவரி", hours: "நேரம்", hoursVal: "திங்கள் – சனி · காலை 10:00 – மாலை 7:00", phone: "தொலைபேசி", mapTitle: "மதீனா ஹெல்த் & வெல்னஸ் சென்டர் வரைபடம்", call: "இப்போது அழைக்கவும்",
+    eyebrow: "வருகை தாருங்கள் அல்லது செய்தி அனுப்புங்கள்", title: "உங்கள் நலப் பயணத்தைத் தொடங்குங்கள்", address: "முகவரி", hours: "நேரம்", hoursVal: "காலை 8:00 – மதியம் 1:00 · மாலை 5:00 – இரவு 9:00", phone: "தொலைபேசி", mapTitle: "மதீனா ஹெல்த் & வெல்னஸ் சென்டர் வரைபடம்", email: "மின்னஞ்சல்", directions: "வழியைப் பாருங்கள்", call: "இப்போது அழைக்கவும்",
     form: { title: "விசாரணை அனுப்புங்கள்", name: "உங்கள் பெயர்", interest: "எதில் ஆர்வம்?", brief: "சுருக்கமாகச் சொல்லுங்கள் (விருப்பம்)", btn: "வாட்ஸ்அப்பில் தொடரவும்",
-      options: ["உணவு ஆலோசனை", "அக்குபிரஷர் சிகிச்சை", "ஹிஜாமா (கப்பிங்)", "திப் & அக்குபிரஷர் படிப்பு", "உணவு & வாழ்வியல் சிகிச்சை படிப்பு", "ஹிஜாமா பயிலரங்கு", "வேறு ஏதாவது"] },
+      options: ["உணவு ஆலோசனை", "அக்குபிரஷர் சிகிச்சை", "ஹிஜாமா (கப்பிங்)", "நபிவழி மருத்துவப் படிப்பு", "அக்குபிரஷர் படிப்பு", "உணவு & வாழ்வியல் சிகிச்சை படிப்பு", "ஆலோசனை சிகிச்சை படிப்பு", "கப்பிங் (ஹிஜாமா) பயிலரங்கு", "வேறு ஏதாவது"] },
   },
   footer: { recognised: "அங்கீகரிக்கப்பட்டது · பதிவு எண்: 72/2016 · THAAHAA", disclaimer: "இந்த இணையதளத்தில் உள்ள தகவல்கள் கல்வி நோக்கத்திற்கானவை; தொழில்முறை மருத்துவ ஆலோசனை, நோயறிதல் அல்லது அவசர சிகிச்சைக்கு மாற்றல்ல. மருந்துகளை மாற்றும் முன் உங்கள் மருத்துவரை அணுகுங்கள்.", rights: "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை." },
   wa: {
@@ -249,7 +253,7 @@ const ta: Dict = {
 const ur: Dict = {
   meta: {
     title: "مدینہ ہیلتھ اینڈ ویلنس سینٹر | چنئی میں ڈائٹ، حجامہ اور ایکوپریشر",
-    description: "ذاتی ڈائٹ پلان، لائف اسٹائل تھراپی، ایکوپریشر اور حجامہ (کپنگ) — چنئی اور آن لائن۔ طب، ایکوپریشر اور حجامہ کے کورسز۔ 12+ سال کا تجربہ، 5000+ مطمئن کلائنٹس۔",
+    description: "ذاتی ڈائٹ پلان، لائف اسٹائل تھراپی، ایکوپریشر اور حجامہ (کپنگ) — چنئی اور آن لائن۔ ہوم تھراپسٹ کورسز اور حجامہ ورکشاپ۔ 12+ سال کا تجربہ، 5000+ مطمئن کلائنٹس۔",
     locale: "ur_IN",
   },
   nav: { conditions: "امراض", services: "خدمات", courses: "کورسز", about: "ہمارے بارے میں", faq: "سوالات", contact: "رابطہ", book: "مشورہ بُک کریں", menu: "مینو کھولیں/بند کریں", language: "زبان", call: "کال کریں" },
@@ -300,15 +304,19 @@ const ur: Dict = {
   },
   courses: {
     eyebrow: "تعلیم و تربیت", title1: "اپنے خاندان کی دیکھ بھال", title2: "گھر پر سیکھیں",
-    sub: "ایک تجربہ کار معالج سے طبِ نبوی، کپنگ تھراپی اور کلینیکل نیوٹریشن کی مہارتیں حاصل کریں۔",
-    badge: "ہوم تھراپسٹ پروگرام", enquire: "معلومات حاصل کریں",
+    sub: "طبِ نبوی، ایکوپریشر، ڈائٹ اور لائف اسٹائل تھراپی اور کونسلنگ کے آن لائن کورسز، اور ساتھ ہی کپنگ (حجامہ) کی عملی ورکشاپ۔",
+    enquire: "معلومات حاصل کریں",
     items: [
-      { title: "طب اور ایکوپریشر کورس", text: "طب (طبِ نبوی) کے تصورات، شفا بخش طبی غذائیں، اور ایکوپریشر کا علم و فن — میریڈین تھیوری، پوائنٹس کی پہچان، اور درد، ذہنی دباؤ اور میٹابولک مسائل کے علاج کے طریقے۔", tags: ["طب", "ایکوپریشر", "میریڈین تھیوری", "طریقۂ علاج"] },
-      { title: "ڈائٹ اور لائف اسٹائل تھراپی کورس", text: "کلینیکل نیوٹریشن کا کورس: علاجی ڈائٹ پلاننگ، غذا کے ذریعے مرض کا انتظام، سپلیمنٹ سائنس، اور حقیقی مریضوں کی نگہداشت کے لیے کونسلنگ کی تکنیکیں۔", tags: ["ڈائٹ پلاننگ", "لائف اسٹائل تھراپی", "کونسلنگ"] },
-      { title: "حجامہ (کپنگ تھراپی) ورکشاپ", text: "حجامہ کے روایتی اسلامی طریقۂ علاج پر جامع ورکشاپ۔ گیلی کپنگ، خشک کپنگ، طریقۂ کار، صفائی اور مریض کا انتظام سیکھیں۔", tags: ["گیلی کپنگ", "خشک کپنگ", "طریقۂ کار", "صفائی"] },
+      { title: "طبِ نبوی کورس", badge: "ہوم تھراپسٹ پروگرام", facts: ["آن لائن", "2 ماہ", "18 کلاسز · ہفتے میں 2", "ریکارڈ شدہ ویڈیوز اور چند لائیو سیشنز"], text: "اس کورس میں آپ اسلامی نقطۂ نظر سے صحت اور بیماری، اور شفا کے مسنون طریقوں کو سمجھیں گے۔ آپ مختلف طبی جڑی بوٹیوں اور علاج کے مسنون طریقوں کے بارے میں بھی سیکھیں گے۔" },
+      { title: "ایکوپریشر کورس", badge: "ہوم تھراپسٹ پروگرام", facts: ["آن لائن", "2 ماہ", "18 کلاسز · ہفتے میں 2", "ریکارڈ شدہ ویڈیوز اور چند لائیو سیشنز"], text: "اس کورس میں آپ توانائی کے راستوں اور انسانی جسم میں موجود مختلف ایکوپوائنٹس کے مقامات کے بارے میں سیکھیں گے۔ آپ مختلف بیماریوں کے علاج کے لیے ایکوپوائنٹس کو متحرک کرنے کی مختلف تکنیکیں بھی سیکھیں گے۔" },
+      { title: "ڈائٹ اور لائف اسٹائل تھراپی کورس", badge: "ہوم تھراپسٹ پروگرام", facts: ["آن لائن", "3 ماہ", "25 کلاسز · ہفتے میں 2", "ریکارڈ شدہ ویڈیوز اور چند لائیو سیشنز"], text: "اس کورس میں آپ غذا میں موجود غذائی قدروں اور شفا بخش خصوصیات کے جدید تصورات کے بارے میں سیکھیں گے۔ آپ روزمرہ کی عام بیماریوں کے لیے ڈائٹ پلانز اور لائف اسٹائل تھراپیز کے بارے میں بھی سیکھیں گے۔" },
+      { title: "فلاور ریمیڈیز کے ساتھ کونسلنگ تھراپی", badge: "ہوم تھراپسٹ پروگرام", facts: ["آن لائن", "2 ماہ", "18 کلاسز · ہفتے میں 2", "ریکارڈ شدہ ویڈیوز اور چند لائیو سیشنز"], text: "اس کورس میں آپ ہمارے دور میں عام ذہنی، جذباتی اور موڈ کے امراض کے بارے میں سیکھیں گے۔ آپ ثابت شدہ تکنیکوں، مشقوں اور فلاور ریمیڈیز کے ذریعے ان سے نمٹنا بھی سیکھیں گے۔" },
+      { title: "کپنگ تھراپی (حجامہ) ورکشاپ", badge: "ورکشاپ", facts: ["آف لائن · بالمشافہ", "1–2 دن"], text: "حجامہ کے روایتی اسلامی طریقۂ علاج پر ایک جامع ورکشاپ۔ کپنگ، طریقۂ کار، صفائی اور مریض کا انتظام سیکھیں۔" },
     ],
-    join: { title: "کون شامل ہو سکتا ہے؟", points: ["ہر وہ شخص جو گھر پر اپنے خاندان کی دیکھ بھال کرنا چاہتا ہو", "عملی، ہاتھ سے سیکھنے والے طریقے سیکھیں", "12+ سال کے تجربہ کار معالج کی تدریس"], btn: "تاریخیں اور فیس پوچھیں" },
-    pills: { trained: "تربیت یافتہ معالجین", trainedVal: "سیکڑوں", offered: "پیش کیے جانے والے پروگرام", offeredVal: "3 کورسز" },
+    features: { title: "آپ کو کیا ملے گا", items: ["ریکارڈ شدہ سیشنز", "PDF فارمیٹ میں مطالعاتی مواد", "سوالات کے حل اور دہرائی کے لیے لائیو کلاسز", "اپنی رفتار سے سیکھیں", "کورس کے تمام مواد تک تاحیات رسائی", "کورس مکمل ہونے پر شرکت کا سرٹیفکیٹ"] },
+    schedule: { title: "بیچ کا شیڈول", items: [["اپریل – مئی", "فلاور ریمیڈیز کے ساتھ کونسلنگ تھراپی"], ["جون – جولائی", "طبِ نبوی"], ["اگست – ستمبر", "ایکوپریشر"], ["اکتوبر – دسمبر", "ڈائٹ اور لائف اسٹائل تھراپی"]] as [string, string][] },
+    join: { title: "کون شامل ہو سکتا ہے؟", points: ["ڈائٹیشنز، فزیشنز، سائیکوتھراپسٹس، ہیلتھ کوچز اور صحت میں دلچسپی رکھنے والے افراد", "انگریزی، اردو اور تمل میں تدریس", "صرف شرکت کا سرٹیفکیٹ دیا جاتا ہے", "فیس کی تفصیلات صرف دریافت کرنے پر بتائی جاتی ہیں"], btn: "تاریخیں اور فیس پوچھیں" },
+    pills: { trained: "تربیت یافتہ معالجین", trainedVal: "سیکڑوں", offered: "پیش کیے جانے والے پروگرام", offeredVal: "4 کورسز + ورکشاپ" },
   },
   about: {
     eyebrow: "ہمارے بارے میں", title1: "صحت کا آغاز", title2: "گھر سے",
@@ -328,11 +336,7 @@ const ur: Dict = {
   },
   testimonials: {
     eyebrow: "اچھے الفاظ", title: "ہمارے کلائنٹس کی کہانیاں",
-    items: [
-      { name: "کلائنٹ کا نام", place: "چنئی", text: "نمونہ متن — لانچ سے پہلے اسے کسی حقیقی کلائنٹ کی رائے سے بدل دیں۔" },
-      { name: "کلائنٹ کا نام", place: "آن لائن کلائنٹ", text: "نمونہ متن — لانچ سے پہلے اسے کسی حقیقی کلائنٹ کی رائے سے بدل دیں۔" },
-      { name: "کلائنٹ کا نام", place: "دبئی", text: "نمونہ متن — لانچ سے پہلے اسے کسی حقیقی کلائنٹ کی رائے سے بدل دیں۔" },
-    ],
+    items: [],
     rating: "گوگل ریٹنگ", ratingNote: "5000+ مطمئن کلائنٹس", shareTitle: "کیا آپ نے ہم سے علاج کروایا ہے؟", shareBtn: "اپنا تجربہ شیئر کریں",
   },
   faq: {
@@ -341,14 +345,16 @@ const ur: Dict = {
       ["کیا آپ آن لائن مشورہ دیتے ہیں؟", "جی ہاں۔ ہندوستان اور بیرونِ ملک کہیں سے بھی آن لائن، یا چنئی کے رائے پیٹہ مرکز میں بالمشافہ مشورہ دستیاب ہے۔"],
       ["پہلے سیشن میں کیا ہوتا ہے؟", "ہم آپ کی طبی تاریخ، رپورٹس، غذا اور طرزِ زندگی کا جائزہ لے کر ذاتی پلان بناتے ہیں اور فالو اَپ طے کرتے ہیں۔"],
       ["کیا حجامہ محفوظ ہے؟", "حجامہ تربیت یافتہ معالج ایک بار استعمال ہونے والے جراثیم سے پاک آلات اور سخت صفائی کے اصولوں کے ساتھ کرتے ہیں۔ ہر سیشن سے پہلے ہم موزونیت کا جائزہ لیتے ہیں۔"],
-      ["کورسز میں کون شامل ہو سکتا ہے؟", "ہر وہ شخص جو اپنی اور اپنے خاندان کی گھر پر دیکھ بھال کرنا چاہتا ہو — ہوم تھراپسٹ پروگراموں کے لیے طبی پس منظر ضروری نہیں۔"],
-      ["کیا سرٹیفکیٹ ملے گا؟", "کورس کی مدت، شیڈول، فیس اور سرٹیفکیٹ کی تفصیلات کے لیے واٹس ایپ پر رابطہ کریں۔"],
+      ["کورسز میں کون شامل ہو سکتا ہے؟", "ہوم تھراپسٹ پروگرام ڈائٹیشنز، فزیشنز، سائیکوتھراپسٹس، ہیلتھ کوچز اور صحت میں دلچسپی رکھنے والے افراد کے لیے ہے۔"],
+      ["کیا سرٹیفکیٹ ملے گا؟", "کورس مکمل ہونے پر صرف شرکت کا سرٹیفکیٹ دیا جاتا ہے۔"],
+      ["کورسز کس زبان میں پڑھائے جاتے ہیں؟", "انگریزی، اردو اور تمل۔"],
+      ["کورس کی فیس کتنی ہے؟", "فیس کی تفصیلات صرف دریافت کرنے پر بتائی جاتی ہیں۔ فیس اور اگلے بیچ کی تاریخوں کے لیے واٹس ایپ پر پیغام بھیجیں۔"],
     ],
   },
   contact: {
-    eyebrow: "تشریف لائیں یا پیغام بھیجیں", title: "اپنے علاج کے سفر کا آغاز کریں", address: "پتہ", hours: "اوقات", hoursVal: "پیر – ہفتہ · صبح 10:00 – شام 7:00", phone: "فون", mapTitle: "مدینہ ہیلتھ اینڈ ویلنس سینٹر کا نقشہ", call: "ابھی کال کریں",
+    eyebrow: "تشریف لائیں یا پیغام بھیجیں", title: "اپنے علاج کے سفر کا آغاز کریں", address: "پتہ", hours: "اوقات", hoursVal: "صبح 8:00 – دوپہر 1:00 · شام 5:00 – رات 9:00", phone: "فون", mapTitle: "مدینہ ہیلتھ اینڈ ویلنس سینٹر کا نقشہ", email: "ای میل", directions: "راستہ دیکھیں", call: "ابھی کال کریں",
     form: { title: "معلومات کے لیے پیغام بھیجیں", name: "آپ کا نام", interest: "آپ کس میں دلچسپی رکھتے ہیں", brief: "مختصر بتائیں (اختیاری)", btn: "واٹس ایپ پر جاری رکھیں",
-      options: ["ڈائٹ مشورہ", "ایکوپریشر تھراپی", "حجامہ (کپنگ)", "طب اور ایکوپریشر کورس", "ڈائٹ اور لائف اسٹائل تھراپی کورس", "حجامہ ورکشاپ", "کچھ اور"] },
+      options: ["ڈائٹ مشورہ", "ایکوپریشر تھراپی", "حجامہ (کپنگ)", "طبِ نبوی کورس", "ایکوپریشر کورس", "ڈائٹ اور لائف اسٹائل تھراپی کورس", "کونسلنگ تھراپی کورس", "کپنگ (حجامہ) ورکشاپ", "کچھ اور"] },
   },
   footer: { recognised: "منظور شدہ اور تسلیم شدہ · رجسٹریشن نمبر: 72/2016 · THAAHAA", disclaimer: "اس سائٹ پر دی گئی معلومات تعلیمی مقصد کے لیے ہیں اور پیشہ ورانہ طبی مشورے، تشخیص یا ہنگامی علاج کا متبادل نہیں۔ دوا بدلنے سے پہلے اپنے ڈاکٹر سے مشورہ کریں۔", rights: "جملہ حقوق محفوظ ہیں۔" },
   wa: {

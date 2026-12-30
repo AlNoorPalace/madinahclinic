@@ -16,6 +16,7 @@ export default function TestimonialsBento({ t }: { t: Dict }) {
           <h2 className="grad-text-h">{x.title}</h2>
         </Reveal>
         <div className="bento test-bento">
+          {/* Quote tiles show only once genuine client reviews are added in lib/i18n.ts */}
           {x.items.map((it, i) => (
             <Reveal key={i} className={`b ts-q ts-q${i + 1}`} delay={i * 80}>
               <figure className="gt light quote-tile">

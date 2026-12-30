@@ -1,7 +1,7 @@
 import Reveal from "./Reveal";
 import Icon, { type IconName } from "./Icon";
 import Bloom from "./Bloom";
-import { ArrowRight, Check, GraduationCap, Users } from "lucide-react";
+import { ArrowRight, Check, CalendarDays, GraduationCap, Users } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { courseIcons, waLink } from "@/lib/site";
 import { fill, type Dict } from "@/lib/i18n";
@@ -20,15 +20,15 @@ export default function CoursesBento({ t }: { t: Dict }) {
 
         <div className="bento bento-c">
           {c.items.map((it, i) => (
-            <Reveal key={it.title} className={`b c-course c${i + 1}`} delay={i * 90}>
+            <Reveal key={it.title} className={`b c-course c${i + 1}`} delay={(i % 2) * 90}>
               <article className="gt course-tile">
                 <div className="cr-head">
                   <i className="squircle" aria-hidden><Icon name={courseIcons[i] as IconName} /></i>
-                  <span className="badge">{c.badge}</span>
+                  <span className="badge">{it.badge}</span>
                 </div>
                 <h3>{it.title}</h3>
+                <ul className="tags facts">{it.facts.map((f) => <li key={f}>{f}</li>)}</ul>
                 <p>{it.text}</p>
-                <ul className="tags">{it.tags.map((tg) => <li key={tg}>{tg}</li>)}</ul>
                 <a className="pill" target="_blank" rel="noopener noreferrer" href={waLink(fill(t.wa.course, { x: it.title }))}>
                   <FaWhatsapp size={17} aria-hidden /> {c.enquire} <ArrowRight size={14} aria-hidden className="flip" />
                 </a>
@@ -36,7 +36,25 @@ export default function CoursesBento({ t }: { t: Dict }) {
             </Reveal>
           ))}
 
-          <Reveal className="b c-info" delay={280}>
+          <Reveal className="b c-feat" delay={90}>
+            <div className="gt white-tile">
+              <b className="wt-title">{c.features.title}</b>
+              <ul className="chk-list two-col">{c.features.items.map((p) => <li key={p}><Check size={16} aria-hidden /> {p}</li>)}</ul>
+            </div>
+          </Reveal>
+
+          <Reveal className="b c-sched">
+            <div className="gt white-tile">
+              <b className="wt-title"><CalendarDays size={18} aria-hidden /> {c.schedule.title}</b>
+              <dl className="sched">
+                {c.schedule.items.map(([when, what]) => (
+                  <div key={when}><dt>{when}</dt><dd>{what}</dd></div>
+                ))}
+              </dl>
+            </div>
+          </Reveal>
+
+          <Reveal className="b c-info" delay={90}>
             <div className="gt white-tile">
               <b className="wt-title">{c.join.title}</b>
               <ul className="chk-list">{c.join.points.map((p) => <li key={p}><Check size={16} aria-hidden /> {p}</li>)}</ul>
@@ -44,7 +62,7 @@ export default function CoursesBento({ t }: { t: Dict }) {
             </div>
           </Reveal>
 
-          <Reveal className="b c-pills" delay={340}>
+          <Reveal className="b c-pills" delay={180}>
             <div className="pill-stack">
               <div className="gt pill-tile"><span className="pi"><Users size={22} aria-hidden /></span><div><small>{c.pills.trained}</small><b>{c.pills.trainedVal}</b></div></div>
               <div className="gt pill-tile"><span className="pi"><GraduationCap size={22} aria-hidden /></span><div><small>{c.pills.offered}</small><b>{c.pills.offeredVal}</b></div></div>

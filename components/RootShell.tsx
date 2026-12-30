@@ -22,7 +22,11 @@ export function buildMetadata(lang: Lang): Metadata {
 export default function RootShell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
   const ld = {
     "@context": "https://schema.org", "@type": "MedicalBusiness", name: site.name, url: site.url,
+    telephone: site.phone, email: site.email,
     address: { "@type": "PostalAddress", streetAddress: "No.21, Muhammed Hussain Khan Lane, Dr. Besant Road, Royapettah", addressLocality: "Chennai", postalCode: "600014", addressCountry: "IN" },
+    geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
+    hasMap: site.mapsUrl,
+    sameAs: [site.youtube, site.facebook, site.instagram].filter(Boolean),
     aggregateRating: { "@type": "AggregateRating", ratingValue: "4.8", bestRating: "5" },
   };
   const fonts = `${serif.variable} ${sans.variable}`;
