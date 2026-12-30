@@ -2,6 +2,7 @@
 // All visible copy (English / Tamil / Urdu) lives in lib/i18n.ts.
 export const site = {
   name: "Madina Health & Wellness Centre",
+  tagline: "Supporting holistic ways of healing.",
   url: "https://madinahealtheducation.com",
   whatsapp: "919884527003", // WhatsApp bookings, international format, digits only
   phone: "+919884527003", // for tel: links (click-to-call)

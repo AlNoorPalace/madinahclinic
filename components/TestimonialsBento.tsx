@@ -1,6 +1,6 @@
 import Reveal from "./Reveal";
 import Bloom from "./Bloom";
-import { Quote, Star } from "lucide-react";
+import { Star } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { waLink } from "@/lib/site";
 import type { Dict } from "@/lib/i18n";
@@ -15,17 +15,19 @@ export default function TestimonialsBento({ t }: { t: Dict }) {
           <span className="eyebrow">{x.eyebrow}</span>
           <h2 className="grad-text-h">{x.title}</h2>
         </Reveal>
-        <div className="bento test-bento">
-          {/* Quote tiles show only once genuine client reviews are added in lib/i18n.ts */}
+        {x.note && <p className="rv-note">{x.note}</p>}
+        <div className="reviews">
           {x.items.map((it, i) => (
-            <Reveal key={i} className={`b ts-q ts-q${i + 1}`} delay={i * 80}>
+            <Reveal key={it.name} className="rv" delay={(i % 3) * 80}>
               <figure className="gt light quote-tile">
-                <Quote size={28} strokeWidth={1.6} aria-hidden className="qmark" />
-                <blockquote>{it.text}</blockquote>
-                <figcaption><b>{it.name}</b> · {it.place}</figcaption>
+                <span className="stars rv-stars" aria-label="5/5">{[0, 1, 2, 3, 4].map((k) => <Star key={k} size={16} fill="currentColor" strokeWidth={0} aria-hidden />)}</span>
+                <blockquote lang="en" dir="ltr">{it.text}</blockquote>
+                <figcaption><b dir="ltr">{it.name}</b> · {x.source}</figcaption>
               </figure>
             </Reveal>
           ))}
+        </div>
+        <div className="bento test-bento">
           <Reveal className="b ts-rate" delay={120}>
             <div className="gt gold-tile rate-tile">
               <small>{x.rating}</small>

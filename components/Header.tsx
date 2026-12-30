@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Sparkles, Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import { site, waLink } from "@/lib/site";
 import { langs, langLabel, langPath, type Lang } from "@/lib/i18n";
 
@@ -22,7 +22,7 @@ export default function Header({ lang, labels, waBook }: Props) {
     <header className={solid ? "hdr solid" : "hdr"}>
       <div className="wrap hdr-in">
         <a href="#top" className="brand" aria-label={site.name}>
-          <span className="brand-mark" aria-hidden><Sparkles size={24} strokeWidth={1.8} /></span>
+          <img className="brand-logo" src="/images/logo-160.png" width={44} height={44} alt="" />
           <span><b>Madina</b><small>Health &amp; Wellness Centre</small></span>
         </a>
         <nav className={open ? "nav open" : "nav"} aria-label="Primary">

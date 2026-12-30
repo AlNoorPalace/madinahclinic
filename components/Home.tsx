@@ -144,7 +144,9 @@ export default function Home({ lang }: { lang: Lang }) {
 
       <footer className="foot">
         <div className="wrap">
+          <img className="foot-logo" src="/images/logo-160.png" width={80} height={80} alt="" loading="lazy" />
           <b>{site.name}</b>
+          <p className="tagline" dir="ltr">{site.tagline}</p>
           <div className="socials">
             {site.instagram && <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram size={20} /></a>}
             <a href={site.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube"><FaYoutube size={20} /></a>

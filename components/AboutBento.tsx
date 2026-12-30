@@ -30,7 +30,7 @@ export default function AboutBento({ t }: { t: Dict }) {
               <div className="portrait" role="img" aria-label={a.founder.photoAlt}><span>SA</span></div>
               <span className="eyebrow">{a.founder.label}</span>
               <h3>{a.founder.name}</h3>
-              <small className="creds" dir="ltr">M.Sc, M.Acu, DND, DCP</small>
+              <small className="creds" dir="ltr">M.Sc., M.Acu, Dip. Nutrition, DCP</small>
               <p>{a.founder.text}</p>
               <a className="pill dark-pill" href={waLink(t.wa.bookWith)} target="_blank" rel="noopener noreferrer"><FaWhatsapp size={17} aria-hidden /> {a.founder.btn}</a>
             </div>

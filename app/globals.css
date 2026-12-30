@@ -569,6 +569,10 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .c3{grid-column:1/7;grid-row:2}.c4{grid-column:7/13;grid-row:2}
 .c5{grid-column:1/6;grid-row:3}.c-feat{grid-column:6/13;grid-row:3}
 .c-sched{grid-column:1/5;grid-row:4}.c-info{grid-column:5/10;grid-row:4}.c-pills{grid-column:10/13;grid-row:4}
+.p1{grid-column:1/7;grid-row:5}.p2{grid-column:7/13;grid-row:5}
+.poster-tile{display:block;padding:0;overflow:hidden;border-radius:22px;line-height:0}
+.poster-tile img{width:100%;height:auto;display:block;transition:transform .4s}
+.poster-tile:hover img{transform:scale(1.02)}
 .course-tile .facts{margin:0}
 .course-tile .facts li{background:rgba(255,231,168,.14);color:#ffe7a8}
 .c-feat .white-tile,.c-sched .white-tile{height:100%}
@@ -594,7 +598,8 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .dark-pill:hover{background:#136450;box-shadow:0 0 26px rgba(15,76,58,.45)}
 .c-info .white-tile{display:flex;flex-direction:column}
 .c-info .chk-list{flex:1}
-@media(max-width:1000px){.c1,.c2,.c3,.c4,.c5,.c-feat,.c-sched,.c-info,.c-pills{grid-column:1/-1;grid-row:auto}}
+@media(max-width:1000px){.c1,.c2,.c3,.c4,.c5,.c-feat,.c-sched,.c-info,.c-pills{grid-column:1/-1;grid-row:auto}.p1,.p2{grid-column:span 6;grid-row:auto}}
+@media(max-width:600px){.p1,.p2{grid-column:1/-1}}
 @media(max-width:600px){.chk-list.two-col{grid-template-columns:1fr}}
 
 /* about (light glass on aurora) */
@@ -798,3 +803,15 @@ html[lang=ur] h1{line-height:1.45}html[lang=ta] h1{line-height:1.25}
 @media(min-width:901px){.cr-reg{grid-column:1/6;grid-row:1/4}.cr-d{grid-column:6/13}.cr-d1{grid-row:1}.cr-d2{grid-row:2}.cr-d3{grid-row:3}}
 /* floating buttons: smaller on phones so they cover less */
 @media(max-width:900px){.fab,.callfab{width:50px;height:50px}.fab svg{width:26px;height:26px}.foot{padding-bottom:90px}.hero .tilt-card{background:rgba(255,255,255,.16)}}
+
+/* brand logo + reviews */
+.brand-logo{width:44px;height:44px;border-radius:50%;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.foot-logo{width:80px;height:80px;border-radius:50%;margin:0 auto 12px;display:block}
+.foot .tagline{font-style:italic;color:#d8c27a;margin-top:4px}
+.rv-note{text-align:center;color:var(--mute);font-size:.85rem;margin:-8px 0 18px}
+.reviews{column-count:3;column-gap:18px;margin-bottom:18px}
+.reviews .rv{break-inside:avoid;margin-bottom:18px;display:block}
+.reviews .quote-tile blockquote{white-space:pre-line;text-align:left;font-size:.93rem;line-height:1.55}
+.rv-stars{color:var(--gold);display:flex;gap:2px}
+@media(max-width:1000px){.reviews{column-count:2}}
+@media(max-width:640px){.reviews{column-count:1}}

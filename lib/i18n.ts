@@ -7,6 +7,19 @@ export const langLabel: Record<Lang, string> = { en: "EN", ta: "தமிழ்"
 export const dirOf = (l: Lang) => (l === "ur" ? "rtl" : "ltr");
 export const fill = (s: string, vars: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
 
+// Google reviews, quoted exactly as posted (first names only). Shown in English on every language page.
+const reviews = [
+  { name: "Ameena", text: "I had been experiencing chronic PCOS/PCOD, stage 2 fatty liver, severe neck pain, numbness due to Cervical spondylosis, high blood pressure issues since several years. Despite undergoing various allopathic treatments, I found only temporary relief. I then learned about Therapist Abdul Ahad, his acupuncture treatment & Diet therapy. He provided valuable insights into my health. He recommended starting with Hijama therapy, which greatly improved my well-being, thanks to the skilled procedure done by his wife. Subsequently, Mr. Abdul Ahad performed acupuncture treatment, he gave a diet & lifestyle plan. Alhamdulillah later I experienced a breakthrough with my normal menstrual cycle resuming after eight months. A scan revealed my fatty liver had improved to stage 1 and my blood pressure was under control and my neck pain reduced. Thank you Abdul Ahad sir for your kindness. Your expertise were instrumental in my recovery." },
+  { name: "Aasiyah", text: "After consultation with Abdul Ahad sir I was given a diet plan and guidance. I've followed it for like 50-60% for only 2 months Alhamdulillah the results were shocking. Earlier I had thyroid 18.72 now it's 3.91. I always used to feel lethargic after my delivery. Alhamdulillah through his guidance my energy levels increased, my whole joints & body use to pain these pain resolved just in 10 days my Vitamin D levels were low they have improved now. I used to weigh 70kg, but now I weigh 60kg. I lost 10kgs in 2 months. My baby feed has improved after the diet plan. After fixing my gut through his diet my complexion has started improving. He dealt in a very understanding, polite in a very calm manner. Whenever I've called or texted him so I would highly recommended everyone. May Allah grant him barakah in his work & success Aameen." },
+  { name: "Nazia", text: "MashaAllah!! Alhamdulillah!! The diet plan, lifestyle changes, the guidance and immediate response to all my queries in the light of Qur'an and Sunnah and Modern science by Abdul Ahad sir is just mind-blowing. I cannot thank Allah enough for guiding me to him. May Allah bless you with the best of both the worlds sir. I lost those extra kilos and my inflammation came down to normal by just following the way of Sunnah. All his lectures are awesome and inspire me into learning the Tibb and the Way of our Prophet( sallallahu alaihi wasallam) in leading a healthy, productive life of a Muslimah. Jazakillahu Khairan wa kaseeran sir." },
+  { name: "Javid", text: "I had been suffering from swelling and pain in my feet and palms for more than four weeks, and despite many allopathic medications, the symptoms remained. Was tested low on Vit D and RA factor. After consulting Hakeem Abdul Ahad, an acupuncture and hijama session from him, and by following his diet plan, I could see immense difference and the swelling and pain greatly reduced. His concern to treat a problem from its roots is greatly appreciated.\n\nThank you." },
+  { name: "Humera", text: "After consultation with Sir Abdul Ahad I was given a personalised diet plan and guidance which i tried to follow as much as i could and alhamdullilah i got amazing results. My energy was better, my mood improved, my brain fog reduced drastically, vitamin D increased and thyroid levels became normal. Before the consultation i didnt really know if my health could ever improve but after seeing all the positive changes im hopeful. I recommend Sir Abdul Ahad to everyone. He deals with you in a patient and understanding way. May Allah enter him into Jannat al Firdous for all the good he does and i pray that Allah cures everyone ameen" },
+  { name: "Najeeba", text: "Alhamdulillah, I have been fortunate to know about Dr Abdul Ahad's mission to introduce the valuable treatments and medicine in our Islamic Tibb e nabwi system. Just as it has helped me to discover the vast hidden treasures for healing, I am sure there might be thousands of others who have also benefitted from this divine Alternative system. I continue to look forward to more and more courses from Dr Ahad and I have always thought it is my duty to share information about his mission with friends and relatives so that they too can keep good health through this alternative system.\nSubhanallah for the gift of Tibbe nabwi treatments for humanity.\nJazakallahu khairan katheera!" },
+  { name: "Zaina", text: "Alhamdulillah, the courses I have taken with Brother Abdul Ahad have been incredibly informative and beneficial. He generously brings together his years of learning, knowledge and experience, sharing them with us not only so that we may benefit personally, but also so that we may help others.\n\nBrother Abdul Ahad is very giving, sincere and genuinely helpful. His willingness to share his knowledge and support others is truly appreciated. The guidance and treatment plans he has provided have been beneficial to me throughout my own health journey, by the Will of Allah.\n\nAlhamdulillah, I highly recommend investing in the courses and treatment plans he offers.\n\nMay Allah continue to place barakah in his work, increase the benefit He brings to others through it, reward him abundantly for his efforts, and always keep him sincere and steadfast in his servitude to Allah. Ameen" },
+  { name: "Nutrimantic", text: "Jazakallah khairain Kaseerah Ahad sir for your wonderful classes in prophetic medicine and accupunture course. It was my dream to learn about prophetic medicine and i was doing research on that. You have made my way easy by giving me the opportunity to learn more vastly. I got much confident for treating the people in the way Islam has taught us. I hope i would get more opportunities to learn much in this field. I hope you would help me more to achieve my goal. In sha Allah. Once again jazakallah Khairan kaseerah" },
+  { name: "Rahima", text: "By the Grace of God I was fortunate enough to have come across the Prophetic Medicine (Tibbun Nabawi) course of Acupuncture, Acupressure and Sujok therapy conducted by Dr Abdul Ahad.\nBefore joining this course I was going pillar to post trying to find treatments for my aging parents, my husband and self..Most allopathic medicine and procedures for chronic issues either have side effects or result in surgeries which are undesirable.\nThrough these courses I have received a valuable understanding about food and methods to consume different types of food for cure, human body types, it's functioning, it's energies and most importantly its diagnosis .I have also learnt how to improve the health of all body organs through pressure points in a manner which is absolutely safe, long lasting and purely therapeutic.. I feel equipped now to safely, easily and confidently deal with small to big health issues of my family and self. Many thanks to Dr Abdul Ahad for selflessly conducting these courses with immense patience and thoroughness." },
+];
+
 const en = {
   meta: {
     title: "Madina Health & Wellness Centre | Diet, Hijama & Acupressure in Chennai",
@@ -72,6 +85,7 @@ const en = {
     ],
     features: { title: "What you get", items: ["Recorded sessions", "Study material in PDF format", "Live classes for doubt clarification & revision", "Learn at your own pace", "Lifetime access to all the course content", "Participation certificate on course completion"] },
     schedule: { title: "Batch schedule", items: [["April – May", "Counselling Therapy with Flower Remedies"], ["June – July", "Prophetic Medicine"], ["August – September", "Acupressure"], ["October – December", "Diet & Lifestyle Therapy"]] as [string, string][] },
+    posters: { title: "Course posters", alts: ["Diet & Lifestyle Therapy online course poster", "Prophetic Medicine (Thibbe Nabawi) online course poster"], tap: "Tap a poster to see it full size." },
     join: { title: "Who can join?", points: ["Dietitians, physicians, psychotherapists, health coaches & health enthusiasts", "Taught in English, Urdu and Tamil", "Only a participation certificate is given", "Fee details are shared on enquiry"], btn: "Ask for dates & fees" },
     pills: { trained: "Practitioners trained", trainedVal: "Hundreds", offered: "Programmes offered", offeredVal: "4 courses + workshop" },
   },
@@ -82,7 +96,7 @@ const en = {
     p2a: "We teach time-tested practices of Thibb, Acupressure and Aromatherapy so everyday people can step into the role of a ", p2b: "“home therapist”", p2c: " — caring for themselves and their loved ones, and addressing minor ailments before they escalate.",
     founder: { label: "Founder", name: "Syed Abdul Ahad", text: "With over 12 years of hands-on clinical experience, he combines evidence-based modern dietetics with traditional Islamic healing practices — treating patients across India & abroad and training hundreds of practitioners.", btn: "Book with him", photoAlt: "Photo of Syed Abdul Ahad (to be added)" },
     practises: "What he practises",
-    points: ["Certified Acupuncturist (M.Acu)", "Cupping Therapy – Hijama Practitioner", "Dietitian & Nutritionist", "Counselling Therapist", "Trained hundreds of practitioners", "Online & offline consultations"],
+    points: ["Certified Acupuncturist (M.Acu)", "Cupping Therapy – Hijama Practitioner", "Dietitian & Nutritionist", "Counselling Therapist", "Trained hundreds of practitioners", "Online & offline consultations", "Thibb coach"],
     pills: { exp: "Clinical experience", expVal: "12+ years", trained: "Trained", trainedVal: "Hundreds" },
     quote: "“Compassionate, holistic care — always just a touch or a breath away.”", visit: "Visit the clinic",
   },
@@ -93,7 +107,7 @@ const en = {
   },
   testimonials: {
     eyebrow: "Kind words", title: "Stories from our clients",
-    items: [] as { name: string; place: string; text: string }[],
+    items: reviews, source: "Google review", note: "",
     rating: "Google rating", ratingNote: "Rated by 5000+ happy clients", shareTitle: "Been treated by us?", shareBtn: "Share your experience",
   },
   faq: {
@@ -194,6 +208,7 @@ const ta: Dict = {
     ],
     features: { title: "உங்களுக்குக் கிடைப்பவை", items: ["பதிவு செய்யப்பட்ட வகுப்புகள்", "PDF வடிவில் பாடக் குறிப்புகள்", "சந்தேகம் தீர்க்கவும் மீள்பார்வைக்கும் நேரலை வகுப்புகள்", "உங்கள் வேகத்தில் கற்கலாம்", "அனைத்துப் பாட உள்ளடக்கத்திற்கும் வாழ்நாள் அணுகல்", "படிப்பு நிறைவில் பங்கேற்புச் சான்றிதழ்"] },
     schedule: { title: "வகுப்பு அட்டவணை", items: [["ஏப்ரல் – மே", "மலர் மருந்துகளுடன் ஆலோசனை சிகிச்சை"], ["ஜூன் – ஜூலை", "நபிவழி மருத்துவம்"], ["ஆகஸ்ட் – செப்டம்பர்", "அக்குபிரஷர்"], ["அக்டோபர் – டிசம்பர்", "உணவு & வாழ்வியல் சிகிச்சை"]] as [string, string][] },
+    posters: { title: "படிப்பு சுவரொட்டிகள்", alts: ["உணவு & வாழ்வியல் சிகிச்சை ஆன்லைன் படிப்பின் சுவரொட்டி", "நபிவழி மருத்துவம் (திப்பே நபவி) ஆன்லைன் படிப்பின் சுவரொட்டி"], tap: "முழு அளவில் பார்க்க சுவரொட்டியைத் தொடுங்கள்." },
     join: { title: "யார் சேரலாம்?", points: ["உணவியல் நிபுணர்கள், மருத்துவர்கள், உளவியல் சிகிச்சையாளர்கள், ஹெல்த் கோச்கள் & ஆரோக்கிய ஆர்வலர்கள்", "ஆங்கிலம், உருது, தமிழில் கற்பிக்கப்படுகிறது", "பங்கேற்புச் சான்றிதழ் மட்டுமே வழங்கப்படும்", "கட்டண விவரங்கள் விசாரித்தால் மட்டுமே பகிரப்படும்"], btn: "தேதி & கட்டணம் கேளுங்கள்" },
     pills: { trained: "பயிற்சி பெற்றவர்கள்", trainedVal: "நூற்றுக்கணக்கானோர்", offered: "வழங்கப்படும் திட்டங்கள்", offeredVal: "4 படிப்புகள் + பயிலரங்கு" },
   },
@@ -204,7 +219,7 @@ const ta: Dict = {
     p2a: "திப், அக்குபிரஷர், அரோமாதெரபி ஆகிய காலத்தால் சோதிக்கப்பட்ட முறைகளைக் கற்றுத்தருகிறோம் — சாதாரண மக்களும் ", p2b: "“ஹோம் தெரபிஸ்ட்”", p2c: " ஆகி, தங்களையும் தங்கள் அன்பானவர்களையும் பராமரிக்கவும், சிறிய உடல்நலக் குறைகள் பெரிதாகும் முன் கவனிக்கவும்.",
     founder: { label: "நிறுவனர்", name: "சையத் அப்துல் அஹத்", text: "12 ஆண்டுகளுக்கும் மேலான நேரடி மருத்துவ அனுபவத்துடன், ஆதார அடிப்படையிலான நவீன உணவியலையும் பாரம்பரிய இஸ்லாமிய சிகிச்சை முறைகளையும் இணைக்கிறார் — இந்தியாவிலும் வெளிநாடுகளிலும் நோயாளிகளுக்கு சிகிச்சை அளித்து, நூற்றுக்கணக்கானோருக்குப் பயிற்சி அளித்துள்ளார்.", btn: "அவருடன் பதிவு செய்யுங்கள்", photoAlt: "சையத் அப்துல் அஹத் புகைப்படம் (சேர்க்கப்படும்)" },
     practises: "அவர் செய்யும் பணிகள்",
-    points: ["சான்றிதழ் பெற்ற அக்குபங்சரிஸ்ட் (M.Acu)", "கப்பிங் சிகிச்சை – ஹிஜாமா நிபுணர்", "டயட்டீஷியன் & ஊட்டச்சத்து நிபுணர்", "ஆலோசனை சிகிச்சையாளர்", "நூற்றுக்கணக்கான நிபுணர்களுக்குப் பயிற்சி", "ஆன்லைன் & நேரடி ஆலோசனை"],
+    points: ["சான்றிதழ் பெற்ற அக்குபங்சரிஸ்ட் (M.Acu)", "கப்பிங் சிகிச்சை – ஹிஜாமா நிபுணர்", "டயட்டீஷியன் & ஊட்டச்சத்து நிபுணர்", "ஆலோசனை சிகிச்சையாளர்", "நூற்றுக்கணக்கான நிபுணர்களுக்குப் பயிற்சி", "ஆன்லைன் & நேரடி ஆலோசனை", "திப் பயிற்சியாளர்"],
     pills: { exp: "மருத்துவ அனுபவம்", expVal: "12+ ஆண்டுகள்", trained: "பயிற்சி அளித்தவர்கள்", trainedVal: "நூற்றுக்கணக்கானோர்" },
     quote: "“அன்பும் அக்கறையும் நிறைந்த முழுமையான பராமரிப்பு — எப்போதும் ஒரு தொடுதல், ஒரு சுவாசம் தூரத்தில்.”", visit: "கிளினிக்கிற்கு வாருங்கள்",
   },
@@ -215,7 +230,7 @@ const ta: Dict = {
   },
   testimonials: {
     eyebrow: "அன்பான வார்த்தைகள்", title: "எங்கள் வாடிக்கையாளர்களின் அனுபவங்கள்",
-    items: [],
+    items: reviews, source: "கூகுள் மதிப்பாய்வு", note: "கூகுளில் பதிவிட்டபடியே ஆங்கிலத்தில் காட்டப்பட்டுள்ளன.",
     rating: "கூகுள் மதிப்பீடு", ratingNote: "5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்", shareTitle: "எங்களிடம் சிகிச்சை பெற்றீர்களா?", shareBtn: "உங்கள் அனுபவத்தைப் பகிருங்கள்",
   },
   faq: {
@@ -315,6 +330,7 @@ const ur: Dict = {
     ],
     features: { title: "آپ کو کیا ملے گا", items: ["ریکارڈ شدہ سیشنز", "PDF فارمیٹ میں مطالعاتی مواد", "سوالات کے حل اور دہرائی کے لیے لائیو کلاسز", "اپنی رفتار سے سیکھیں", "کورس کے تمام مواد تک تاحیات رسائی", "کورس مکمل ہونے پر شرکت کا سرٹیفکیٹ"] },
     schedule: { title: "بیچ کا شیڈول", items: [["اپریل – مئی", "فلاور ریمیڈیز کے ساتھ کونسلنگ تھراپی"], ["جون – جولائی", "طبِ نبوی"], ["اگست – ستمبر", "ایکوپریشر"], ["اکتوبر – دسمبر", "ڈائٹ اور لائف اسٹائل تھراپی"]] as [string, string][] },
+    posters: { title: "کورس پوسٹرز", alts: ["ڈائٹ اور لائف اسٹائل تھراپی آن لائن کورس کا پوسٹر", "طبِ نبوی آن لائن کورس کا پوسٹر"], tap: "پوری سائز میں دیکھنے کے لیے پوسٹر پر ٹیپ کریں۔" },
     join: { title: "کون شامل ہو سکتا ہے؟", points: ["ڈائٹیشنز، فزیشنز، سائیکوتھراپسٹس، ہیلتھ کوچز اور صحت میں دلچسپی رکھنے والے افراد", "انگریزی، اردو اور تمل میں تدریس", "صرف شرکت کا سرٹیفکیٹ دیا جاتا ہے", "فیس کی تفصیلات صرف دریافت کرنے پر بتائی جاتی ہیں"], btn: "تاریخیں اور فیس پوچھیں" },
     pills: { trained: "تربیت یافتہ معالجین", trainedVal: "سیکڑوں", offered: "پیش کیے جانے والے پروگرام", offeredVal: "4 کورسز + ورکشاپ" },
   },
@@ -325,7 +341,7 @@ const ur: Dict = {
     p2a: "ہم طب، ایکوپریشر اور اروما تھراپی کے آزمودہ طریقے سکھاتے ہیں تاکہ عام لوگ ", p2b: "“ہوم تھراپسٹ”", p2c: " بن کر اپنی اور اپنے پیاروں کی دیکھ بھال کر سکیں، اور چھوٹی بیماریوں کو بڑھنے سے پہلے سنبھال سکیں۔",
     founder: { label: "بانی", name: "سید عبد الاحد", text: "12 سال سے زیادہ کے عملی کلینیکل تجربے کے ساتھ، وہ ثبوت پر مبنی جدید ڈائٹیٹکس کو روایتی اسلامی طریقۂ علاج سے جوڑتے ہیں — ہندوستان اور بیرونِ ملک مریضوں کا علاج کر چکے ہیں اور سیکڑوں معالجین کو تربیت دے چکے ہیں۔", btn: "ان کے ساتھ بُک کریں", photoAlt: "سید عبد الاحد کی تصویر (شامل کی جائے گی)" },
     practises: "وہ کیا کرتے ہیں",
-    points: ["مستند ایکوپنکچرسٹ (M.Acu)", "کپنگ تھراپی – حجامہ پریکٹیشنر", "ڈائٹیشین اور نیوٹریشنسٹ", "کونسلنگ تھراپسٹ", "سیکڑوں معالجین کی تربیت", "آن لائن اور آف لائن مشورے"],
+    points: ["مستند ایکوپنکچرسٹ (M.Acu)", "کپنگ تھراپی – حجامہ پریکٹیشنر", "ڈائٹیشین اور نیوٹریشنسٹ", "کونسلنگ تھراپسٹ", "سیکڑوں معالجین کی تربیت", "آن لائن اور آف لائن مشورے", "طب کوچ"],
     pills: { exp: "کلینیکل تجربہ", expVal: "12+ سال", trained: "تربیت یافتہ", trainedVal: "سیکڑوں" },
     quote: "“ہمدردی سے بھرپور ہمہ گیر نگہداشت — ہمیشہ ایک لمس یا ایک سانس کی دوری پر۔”", visit: "کلینک تشریف لائیں",
   },
@@ -336,7 +352,7 @@ const ur: Dict = {
   },
   testimonials: {
     eyebrow: "اچھے الفاظ", title: "ہمارے کلائنٹس کی کہانیاں",
-    items: [],
+    items: reviews, source: "گوگل ریویو", note: "یہ ریویوز گوگل پر جیسے لکھے گئے، ویسے ہی انگریزی میں دکھائے گئے ہیں۔",
     rating: "گوگل ریٹنگ", ratingNote: "5000+ مطمئن کلائنٹس", shareTitle: "کیا آپ نے ہم سے علاج کروایا ہے؟", shareBtn: "اپنا تجربہ شیئر کریں",
   },
   faq: {

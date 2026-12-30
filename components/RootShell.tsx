@@ -14,7 +14,7 @@ export function buildMetadata(lang: Lang): Metadata {
     title: t.meta.title,
     description: t.meta.description,
     keywords: ["diet consultation Chennai", "Hijama Chennai", "acupressure Chennai", "Thibb course", "Hijama course", "clinical nutrition", "Royapettah"],
-    openGraph: { title: t.meta.title, description: t.meta.description, url: path, siteName: site.name, type: "website", locale: t.meta.locale },
+    openGraph: { title: t.meta.title, description: t.meta.description, url: path, siteName: site.name, type: "website", locale: t.meta.locale, images: [{ url: "/images/logo.png", width: 512, height: 512, alt: site.name }] },
     alternates: { canonical: path, languages: { en: "/", ta: "/ta", ur: "/ur", "x-default": "/" } },
   };
 }
@@ -22,7 +22,7 @@ export function buildMetadata(lang: Lang): Metadata {
 export default function RootShell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
   const ld = {
     "@context": "https://schema.org", "@type": "MedicalBusiness", name: site.name, url: site.url,
-    telephone: site.phone, email: site.email,
+    telephone: site.phone, email: site.email, logo: `${site.url}/images/logo.png`, image: `${site.url}/images/logo.png`, slogan: site.tagline,
     address: { "@type": "PostalAddress", streetAddress: "No.21, Muhammed Hussain Khan Lane, Dr. Besant Road, Royapettah", addressLocality: "Chennai", postalCode: "600014", addressCountry: "IN" },
     geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
     hasMap: site.mapsUrl,

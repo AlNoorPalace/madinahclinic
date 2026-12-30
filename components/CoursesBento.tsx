@@ -6,6 +6,8 @@ import { FaWhatsapp } from "react-icons/fa6";
 import { courseIcons, waLink } from "@/lib/site";
 import { fill, type Dict } from "@/lib/i18n";
 
+const posters = ["/images/poster-diet-lifestyle.webp", "/images/poster-prophetic-medicine.webp"];
+
 export default function CoursesBento({ t }: { t: Dict }) {
   const c = t.courses;
   return (
@@ -53,6 +55,14 @@ export default function CoursesBento({ t }: { t: Dict }) {
               </dl>
             </div>
           </Reveal>
+
+          {posters.map((src, i) => (
+            <Reveal key={src} className={`b c-poster p${i + 1}`} delay={i * 90}>
+              <a className="gt poster-tile" href={src} target="_blank" rel="noopener noreferrer" title={c.posters.tap}>
+                <img src={src} width={1024} height={1536} alt={c.posters.alts[i]} loading="lazy" decoding="async" />
+              </a>
+            </Reveal>
+          ))}
 
           <Reveal className="b c-info" delay={90}>
             <div className="gt white-tile">
