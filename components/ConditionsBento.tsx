@@ -38,7 +38,7 @@ export default function ConditionsBento({ t }: { t: Dict }) {
                 <a className="gt light cond-tile" href={waLink(fill(t.wa.learn, { x: title }))} target="_blank" rel="noopener noreferrer">
                   <i className="squircle light" aria-hidden><Ic size={20} strokeWidth={1.7} /></i>
                   <h3>{title}</h3>
-                  <small>{sub}</small>
+                  {sub && <small>{sub}</small>}
                 </a>
               </Reveal>
             );
