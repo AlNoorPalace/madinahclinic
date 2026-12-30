@@ -23,7 +23,7 @@ const reviews = [
 const en = {
   meta: {
     title: "Madina Health & Wellness Centre | Diet, Hijama & Acupressure in Chennai",
-    description: "One-on-one personalised diet plans, lifestyle therapy, acupressure and Hijama (cupping) in Chennai & online — plus Home Therapist courses and a Hijama workshop. 12+ years, 5000+ happy clients.",
+    description: "One-on-one personalised diet plans, lifestyle therapy, acupressure and Hijama (cupping) in Chennai & online — plus Home Therapist courses and a Hijama workshop. 12+ years, 6000+ happy clients.",
     locale: "en_IN",
   },
   nav: { conditions: "Conditions", services: "Services", courses: "Courses", about: "About", faq: "FAQ", contact: "Contact", book: "Book Consultation", menu: "Toggle menu", language: "Language", call: "Call us" },
@@ -108,7 +108,7 @@ const en = {
   testimonials: {
     eyebrow: "Kind words", title: "Stories from our clients",
     items: reviews, source: "Google review", note: "",
-    rating: "Google rating", ratingNote: "Rated by 5000+ happy clients", shareTitle: "Been treated by us?", shareBtn: "Share your experience",
+    rating: "Google rating", ratingNote: "Rated by 6000+ happy clients", shareTitle: "Been treated by us?", shareBtn: "Share your experience",
   },
   faq: {
     eyebrow: "Questions", title: "Frequently asked",
@@ -146,7 +146,7 @@ export type Dict = typeof en;
 const ta: Dict = {
   meta: {
     title: "மதீனா ஹெல்த் & வெல்னஸ் சென்டர் | சென்னையில் உணவு, ஹிஜாமா & அக்குபிரஷர்",
-    description: "தனிப்பட்ட உணவுத் திட்டங்கள், வாழ்வியல் சிகிச்சை, அக்குபிரஷர் மற்றும் ஹிஜாமா (கப்பிங்) — சென்னையிலும் ஆன்லைனிலும். ஹோம் தெரபிஸ்ட் படிப்புகள் & ஹிஜாமா பயிலரங்கு. 12+ ஆண்டு அனுபவம், 5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்.",
+    description: "தனிப்பட்ட உணவுத் திட்டங்கள், வாழ்வியல் சிகிச்சை, அக்குபிரஷர் மற்றும் ஹிஜாமா (கப்பிங்) — சென்னையிலும் ஆன்லைனிலும். ஹோம் தெரபிஸ்ட் படிப்புகள் & ஹிஜாமா பயிலரங்கு. 12+ ஆண்டு அனுபவம், 6000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்.",
     locale: "ta_IN",
   },
   nav: { conditions: "நோய்கள்", services: "சேவைகள்", courses: "படிப்புகள்", about: "எங்களைப் பற்றி", faq: "கேள்விகள்", contact: "தொடர்புக்கு", book: "ஆலோசனை பெறுங்கள்", menu: "மெனுவை மாற்று", language: "மொழி", call: "அழைக்கவும்" },
@@ -231,7 +231,7 @@ const ta: Dict = {
   testimonials: {
     eyebrow: "அன்பான வார்த்தைகள்", title: "எங்கள் வாடிக்கையாளர்களின் அனுபவங்கள்",
     items: reviews, source: "கூகுள் மதிப்பாய்வு", note: "கூகுளில் பதிவிட்டபடியே ஆங்கிலத்தில் காட்டப்பட்டுள்ளன.",
-    rating: "கூகுள் மதிப்பீடு", ratingNote: "5000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்", shareTitle: "எங்களிடம் சிகிச்சை பெற்றீர்களா?", shareBtn: "உங்கள் அனுபவத்தைப் பகிருங்கள்",
+    rating: "கூகுள் மதிப்பீடு", ratingNote: "6000+ மகிழ்ச்சியான வாடிக்கையாளர்கள்", shareTitle: "எங்களிடம் சிகிச்சை பெற்றீர்களா?", shareBtn: "உங்கள் அனுபவத்தைப் பகிருங்கள்",
   },
   faq: {
     eyebrow: "கேள்விகள்", title: "அடிக்கடி கேட்கப்படுபவை",
@@ -268,7 +268,7 @@ const ta: Dict = {
 const ur: Dict = {
   meta: {
     title: "مدینہ ہیلتھ اینڈ ویلنس سینٹر | چنئی میں ڈائٹ، حجامہ اور ایکوپریشر",
-    description: "ذاتی ڈائٹ پلان، لائف اسٹائل تھراپی، ایکوپریشر اور حجامہ (کپنگ) — چنئی اور آن لائن۔ ہوم تھراپسٹ کورسز اور حجامہ ورکشاپ۔ 12+ سال کا تجربہ، 5000+ مطمئن کلائنٹس۔",
+    description: "ذاتی ڈائٹ پلان، لائف اسٹائل تھراپی، ایکوپریشر اور حجامہ (کپنگ) — چنئی اور آن لائن۔ ہوم تھراپسٹ کورسز اور حجامہ ورکشاپ۔ 12+ سال کا تجربہ، 6000+ مطمئن کلائنٹس۔",
     locale: "ur_IN",
   },
   nav: { conditions: "امراض", services: "خدمات", courses: "کورسز", about: "ہمارے بارے میں", faq: "سوالات", contact: "رابطہ", book: "مشورہ بُک کریں", menu: "مینو کھولیں/بند کریں", language: "زبان", call: "کال کریں" },
@@ -353,7 +353,7 @@ const ur: Dict = {
   testimonials: {
     eyebrow: "اچھے الفاظ", title: "ہمارے کلائنٹس کی کہانیاں",
     items: reviews, source: "گوگل ریویو", note: "یہ ریویوز گوگل پر جیسے لکھے گئے، ویسے ہی انگریزی میں دکھائے گئے ہیں۔",
-    rating: "گوگل ریٹنگ", ratingNote: "5000+ مطمئن کلائنٹس", shareTitle: "کیا آپ نے ہم سے علاج کروایا ہے؟", shareBtn: "اپنا تجربہ شیئر کریں",
+    rating: "گوگل ریٹنگ", ratingNote: "6000+ مطمئن کلائنٹس", shareTitle: "کیا آپ نے ہم سے علاج کروایا ہے؟", shareBtn: "اپنا تجربہ شیئر کریں",
   },
   faq: {
     eyebrow: "سوالات", title: "اکثر پوچھے جانے والے سوالات",

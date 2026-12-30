@@ -22,7 +22,7 @@ export function waLink(message: string) {
 }
 
 export const stats = [
-  { value: 5000, suffix: "+" },
+  { value: 6000, suffix: "+" },
   { value: 4.8, suffix: "★", decimals: 1 },
   { value: 12, suffix: "" },
   { value: 5, suffix: "k+" },

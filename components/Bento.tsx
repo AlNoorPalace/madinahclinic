@@ -94,7 +94,7 @@ export default function Bento({ t }: { t: Dict }) {
 
           <Reveal className="b b-pills" delay={240}>
             <div className="pill-stack">
-              <div className="gt pill-tile"><span className="pi"><Users size={22} aria-hidden /></span><div><small>{j.pills.clients}</small><b dir="ltr">5000+</b></div><span className="bars" aria-hidden><i /><i /><i /><i /><i /></span></div>
+              <div className="gt pill-tile"><span className="pi"><Users size={22} aria-hidden /></span><div><small>{j.pills.clients}</small><b dir="ltr">6000+</b></div><span className="bars" aria-hidden><i /><i /><i /><i /><i /></span></div>
               <div className="gt pill-tile"><span className="pi"><Star size={22} aria-hidden /></span><div><small>{j.pills.rating}</small><b dir="ltr">4.8 / 5</b></div><span className="chk"><Check size={16} aria-hidden /></span></div>
             </div>
           </Reveal>
